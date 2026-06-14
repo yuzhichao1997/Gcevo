@@ -1,0 +1,1 @@
+import{f as e,o as t,t as n}from"./index-C1M2XEqo.js";var r={};function i(n,r,i,a,o,s){return e(),t(`div`,null,` News `)}var a=n(r,[[`render`,i]]);export{a as default};
